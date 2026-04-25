@@ -1,0 +1,5 @@
+{
+  "name": "Movie Search App",
+  "description": "A modern Movie Search Web Application using React.js, OMDB API, and YouTube Data API v3.",
+  "requestFramePermissions": []
+}
